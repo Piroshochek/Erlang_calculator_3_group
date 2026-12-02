@@ -62,7 +62,7 @@ class ErlangApp(tk.Tk):
         style.configure("Treeview", font=("Segoe UI", 9), rowheight=34)
         style.configure("Treeview.Heading", font=("Segoe UI Semibold", 9))
 
-    # ---------- интерфейс ----------
+    # ---------- интерфейс ---------
     def _build_ui(self):
         header = ttk.Frame(self, style="TFrame", padding=(18, 14, 18, 6))
         header.pack(fill="x")
