@@ -59,7 +59,7 @@ class ErlangApp(tk.Tk):
                         background="#2F5DA8", foreground="white")
         style.map("Accent.TButton", background=[("active", "#244B8A")])
         style.configure("TCombobox", padding=4)
-        style.configure("Treeview", font=("Segoe UI", 9), rowheight=24)
+        style.configure("Treeview", font=("Segoe UI", 9), rowheight=34)
         style.configure("Treeview.Heading", font=("Segoe UI Semibold", 9))
 
     # ---------- интерфейс ----------
@@ -141,7 +141,7 @@ class ErlangApp(tk.Tk):
         heads = ("№", "Задача", "Исходные данные", "v", "a, Эрл", "p, %",
                  "m", "δ, %", "Время")
         widths = (44, 230, 170, 60, 80, 70, 70, 70, 70)
-        self.tree = ttk.Treeview(hist, columns=cols, show="headings", height=7)
+        self.tree = ttk.Treeview(hist, columns=cols, show="headings", height=10)
         for c, h, w in zip(cols, heads, widths):
             self.tree.heading(c, text=h)
             self.tree.column(c, width=w, anchor="center" if c != "task" else "w")
